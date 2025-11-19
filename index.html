@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NaHoraNet - Catálogo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo container">
+    <img src="assets/logo.png" alt="NaHoraNet" class="logo">
+    <div class="brand">
+      <h1>NaHoraNet</h1>
+      <p class="tag">Impressões e Produtos de Informática</p>
+    </div>
+  </header>
+
+  <nav class="filtro container">
+    <button id="btn-serv" class="tab active" onclick="mostrar('servicos')">SERVIÇOS</button>
+    <button id="btn-prod" class="tab" onclick="mostrar('produtos')">PRODUTOS</button>
+  </nav>
+
+  <main class="container main">
+    <section id="servicos" class="painel">
+      <h2>Serviços</h2>
+      <ul class="lista">
+        <li><span>Impressões Pretas</span><span class="valor">A partir de R$ 2,00</span></li>
+        <li><span>Impressões Coloridas</span><span class="valor">R$ 1,00 a R$ 3,00</span></li>
+        <li><span>2ª via de boletos</span><span class="valor">R$ 3,00</span></li>
+        <li><span>Currículos</span><span class="valor">R$ 10,00</span></li>
+        <li><span>Consulta SPC/SERASA</span><span class="valor">R$ 24,90</span></li>
+        <li><span>Contratos de Aluguel</span><span class="valor">R$ 20,00</span></li>
+        <li><span>Recibos / Declarações</span><span class="valor">R$ 7,00</span></li>
+        <li><span>Agendamento para Identidade</span><span class="valor">R$ 15,00</span></li>
+      </ul>
+    </section>
+
+    <section id="produtos" class="painel" style="display:none;">
+      <h2>Produtos</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="assets/produto1.jpg" alt="produto1">
+          <div class="info"><div class="nome">Carregador</div><div class="preco">R$ 39,90</div></div>
+        </div>
+        <div class="card">
+          <img src="assets/produto2.jpg" alt="produto2">
+          <div class="info"><div class="nome">Fone / Acessório</div><div class="preco">R$ 25,90</div></div>
+        </div>
+        <div class="card">
+          <img src="assets/produto3.jpg" alt="produto3">
+          <div class="info"><div class="nome">Power Bank</div><div class="preco">R$ 159,90</div></div>
+        </div>
+        <div class="card">
+          <img src="assets/produto4.jpg" alt="produto4">
+          <div class="info"><div class="nome">Cabos</div><div class="preco">R$ 17,90</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-grid">
+      <div class="contato">
+        <div> <img src="data:," class="ico" alt="" /> <a href="https://wa.me/5561998046939" target="_blank">(61) 9 9804-6939</a></div>
+        <div>✉ <a href="mailto:nahoranet@hotmail.com">nahoranet@hotmail.com</a></div>
+        <div>📍 Rua Eugenio Jardim, Quadra 32, Lote 21, Setor Tradicional, Planaltina-DF</div>
+        <div>📷 <a href="https://www.instagram.com/nahoranet.servicos" target="_blank">@nahoranet.serviços</a></div>
+      </div>
+      <div class="copy">© NaHoraNet</div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
